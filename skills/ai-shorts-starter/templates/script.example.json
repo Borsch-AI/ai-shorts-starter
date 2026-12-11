@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-10-atari-chess",
+  "title": "ChatGPT lost at chess to a 1979 Atari",
+  "frame0": "moving",
+  "hook_title": "A 1979 Atari won",
+  "lines": [
+    {"text": "An Atari from 1979 just beat ChatGPT at chess, on beginner level.", "fact": "atari"},
+    {"text": "It lost track of where its own pieces were and mixed up rooks and bishops.", "fact": "pieces"},
+    {"text": "The Atari only looks two moves ahead. It just never forgets the board."}
+  ],
+  "sources": {
+    "atari": "https://www.pcgamer.com/...  (replace with the primary source)",
+    "pieces": "https://www.tomshardware.com/...  (replace with the primary source)"
+  },
+  "posts": {
+    "youtube_title": "ChatGPT lost at chess to a 1979 Atari",
+    "description": "One line on what happened, then the sources.",
+    "pinned_comment": "Would you have bet on the Atari?"
+  }
+}
